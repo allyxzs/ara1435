@@ -1,0 +1,16 @@
+{
+  "waves": [
+    {
+      "label": "green light",
+      "wavelength_m": 5e-07
+    },
+    {
+      "label": "HI line",
+      "frequency_hz": 1420400000
+    },
+    {
+      "label": "X-ray",
+      "wavelength_m": 1e-09
+    }
+  ]
+}
